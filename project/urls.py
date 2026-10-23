@@ -22,7 +22,6 @@ from django.urls import path
 
 from .urls_ansible import urlpatterns
 
-
 if settings.DEBUG:
     # Serving statics is needed when using uvicorn, but not with runserver
     urlpatterns += staticfiles_urlpatterns()

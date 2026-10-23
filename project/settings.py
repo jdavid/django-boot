@@ -1,4 +1,3 @@
-# ruff: noqa: F403 F405
 
 #
 # Settings load order:
@@ -14,7 +13,6 @@ import socket
 
 # Project
 from project.settings_ansible import *
-
 
 # Applications
 INSTALLED_APPS += [
